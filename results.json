@@ -1,0 +1,151 @@
+{
+  "email": {
+    "rows": 4601,
+    "spam": 1813,
+    "not_spam": 2788,
+    "features": 57,
+    "train": 3450,
+    "test": 1151,
+    "test_spam": 454,
+    "basic": {
+      "accuracy": 83.06,
+      "precision": 77.97,
+      "recall": 79.52,
+      "f1": 0.7874,
+      "tn": 595,
+      "fp": 102,
+      "fn": 93,
+      "tp": 361,
+      "flagged": 463
+    },
+    "logistic": {
+      "accuracy": 92.79,
+      "precision": 93.04,
+      "recall": 88.33,
+      "f1": 0.9062,
+      "tn": 667,
+      "fp": 30,
+      "fn": 53,
+      "tp": 401,
+      "flagged": 431,
+      "auc": 0.9728
+    },
+    "forest": {
+      "accuracy": 95.31,
+      "precision": 96.3,
+      "recall": 91.63,
+      "f1": 0.9391,
+      "tn": 681,
+      "fp": 16,
+      "fn": 38,
+      "tp": 416,
+      "flagged": 432,
+      "auc": 0.9862
+    }
+  },
+  "siem": {
+    "rows": 100655,
+    "attacks": 3377,
+    "normal": 97278,
+    "features": 38,
+    "train": 75491,
+    "test": 25164,
+    "test_attacks": 844,
+    "basic": {
+      "accuracy": 99.25,
+      "precision": 82.98,
+      "recall": 97.63,
+      "f1": 0.8971,
+      "tn": 24151,
+      "fp": 169,
+      "fn": 20,
+      "tp": 824,
+      "flagged": 993
+    },
+    "attack_types": {
+      "smurf": 2409,
+      "neptune": 898,
+      "back": 15,
+      "satan": 15,
+      "ipsweep": 10,
+      "teardrop": 9,
+      "portsweep": 8,
+      "warezclient": 8,
+      "pod": 3,
+      "buffer_overflow": 1,
+      "land": 1
+    },
+    "logistic": {
+      "accuracy": 99.69,
+      "precision": 92.36,
+      "recall": 98.82,
+      "f1": 0.9548,
+      "tn": 24251,
+      "fp": 69,
+      "fn": 10,
+      "tp": 834,
+      "flagged": 903,
+      "auc": 0.999
+    },
+    "forest": {
+      "accuracy": 99.98,
+      "precision": 100.0,
+      "recall": 99.29,
+      "f1": 0.9964,
+      "tn": 24320,
+      "fp": 0,
+      "fn": 6,
+      "tp": 838,
+      "flagged": 838,
+      "auc": 1.0
+    },
+    "rare_types": [
+      "back",
+      "satan",
+      "ipsweep",
+      "teardrop",
+      "portsweep",
+      "warezclient",
+      "pod",
+      "buffer_overflow",
+      "land"
+    ],
+    "rare_test": 18,
+    "rare_caught_basic": 2,
+    "rare_caught_logistic": 10,
+    "rare_caught_forest": 14
+  },
+  "threat": {
+    "catalog_version": "2026.12.18",
+    "as_of": "2026-12-18",
+    "kev": 1861,
+    "ransomware": 366,
+    "ransomware_pct": 19.67,
+    "vendors": 310,
+    "epss_matched": 1853,
+    "epss_rows": 430243,
+    "newest200": {
+      "n": 200,
+      "ransomware": 4,
+      "vendors": 87
+    },
+    "epss200": {
+      "n": 200,
+      "ransomware": 95,
+      "vendors": 76
+    },
+    "due_2026": 383,
+    "added_2026": 377,
+    "median_epss": 0.5593,
+    "median_epss_ransomware": 0.8862,
+    "top_vendors": {
+      "Microsoft": 396,
+      "Cisco": 106,
+      "Apple": 98,
+      "Adobe": 84,
+      "Google": 78
+    },
+    "epss_queue_half_ransomware": 545,
+    "newest_queue_half_ransomware": 1123
+  }
+}
